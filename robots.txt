@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+Disallow: /trader/
+Disallow: /admin/
+Disallow: /aptus-mobile/
+Disallow: /__mockup/
+Disallow: /api/
+
+# Sitemaps
+Sitemap: https://aptusmarket.com/sitemap-index.xml

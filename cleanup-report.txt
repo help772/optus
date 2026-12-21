@@ -1,0 +1,8 @@
+HTML files changed: 13
+Requested SEO metadata, canonical links, JSON-LD and known tracker blocks were targeted.
+Visible page content and normal app JavaScript were preserved.
+
+Possible remaining tracking signature: assets/index-BCfafKix.js
+Possible remaining tracking signature: assets/vendor-ui-B599Gsc1.js
+
+Minified application JS is not blindly rewritten because arbitrary edits can break theme or site functionality.

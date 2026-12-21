@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://aptusmarket.com/</loc>
+    <image:image>
+      <image:loc>https://aptusmarket.com/opengraph.jpg</image:loc>
+      <image:title>Aptus Market CFD trading platform</image:title>
+      <image:caption>Access forex, gold, crypto, energy and indices CFD markets with Aptus Market.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://aptusmarket.com/markets/</loc>
+    <image:image>
+      <image:loc>https://aptusmarket.com/opengraph.jpg</image:loc>
+      <image:title>Aptus Market trading markets</image:title>
+      <image:caption>Explore forex, metals, crypto, energy and global indices CFDs.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://aptusmarket.com/forex/</loc>
+    <image:image>
+      <image:loc>https://aptusmarket.com/opengraph.jpg</image:loc>
+      <image:title>Forex trading with Aptus Market</image:title>
+      <image:caption>Explore major and minor forex pairs through Aptus Market.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://aptusmarket.com/gold/</loc>
+    <image:image>
+      <image:loc>https://aptusmarket.com/opengraph.jpg</image:loc>
+      <image:title>Gold CFD trading with Aptus Market</image:title>
+      <image:caption>Access XAU/USD gold CFD markets with Aptus Market.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://aptusmarket.com/platform/</loc>
+    <image:image>
+      <image:loc>https://aptusmarket.com/opengraph.jpg</image:loc>
+      <image:title>Aptus Market web trading platform</image:title>
+      <image:caption>Review the Aptus Market web terminal and mobile trading experience.</image:caption>
+    </image:image>
+  </url>
+</urlset>
